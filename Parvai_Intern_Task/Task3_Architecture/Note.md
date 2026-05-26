@@ -1,4 +1,4 @@
-# Camera + Accelerometer Fall Detection Pipeline
+# Camera & Accelerometer Fall Detection Pipeline
 
 ## Overview
 
