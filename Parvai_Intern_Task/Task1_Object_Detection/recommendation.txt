@@ -1,0 +1,10 @@
+For a 1.8GHz CPU with 512MB RAM, I would recommend using the 416×416 resolution with frame skipping set to every 2nd frame. 
+This configuration provides a good balance between computational efficiency and detection accuracy.
+The 640×640 configuration produced slightly better detection quality, but it requires higher processing resources and memory usage. 
+In contrast, the 320×320 configuration reduced image quality and caused more class confusion, especially in crowded traffic scenes.
+Frame skipping helped reduce the number of processed frames and lowered computational load. 
+Although FPS improvement was limited, skipping frames can still reduce CPU stress during long-duration deployments.
+The YOLOv8 (YOLOv8n) model is suitable for CPU-only inference because of its lightweight architecture. 
+For embedded or edge devices with limited RAM, maintaining stable inference is more important than achieving maximum accuracy.
+The selected configuration can support real-time monitoring while keeping resource usage manageable.
+This setup is practical for low-power surveillance or smart traffic monitoring applications.

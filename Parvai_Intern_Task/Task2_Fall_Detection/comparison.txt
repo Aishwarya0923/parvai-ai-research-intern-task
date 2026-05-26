@@ -1,0 +1,5 @@
+The Random Forest classifier significantly outperformed the rule-based detector in fall detection accuracy. 
+The ML model used multiple engineered features such as magnitude, rolling mean, rolling standard deviation and delta magnitude to learn complex movement patterns associated with falls. 
+In contrast, the rule-based detector relied only on a fixed threshold and was less adaptable to variations in movement. 
+The Random Forest model achieved a higher F1 score of 0.91 compared to 0.59 for the rule-based method. 
+For a real wearable system, I would prefer a lightweight ML-based approach because it provides better reliability, improved fall discrimination and reduced false detections while remaining suitable for edge deployment.
