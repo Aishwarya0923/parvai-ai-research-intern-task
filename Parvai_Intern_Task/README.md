@@ -1,6 +1,3 @@
-# Parvai AI Research Intern Task Submission
-
-This repository contains solutions for the AI Research Intern — Computer Vision & Sensor Fusion tasks assigned by Parvai Technologies.
 
 ## Tasks Included
 
